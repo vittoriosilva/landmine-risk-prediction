@@ -1,0 +1,9 @@
+datasets
+imbalanced-learn
+matplotlib
+numpy
+pandas
+scikit-learn>=1.8
+seaborn
+tensorflow
+xgboost
